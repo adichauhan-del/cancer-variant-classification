@@ -9,9 +9,10 @@ A machine learning classification project built on the **Cancer Variant Prioriti
 - `app.py` – Interactive Streamlit web application for variant classification
 - `Screenshots/` – Demo screenshots of the running application
 
+
 ## App Demo
-![App Demo 1](Screenshots/demo1.png)
-![App Demo 2](Screenshots/demo2.png)
+![App Demo 1](Cancer_Variant/Screenshots/demo_1.png)
+![App Demo 2](Cancer_Variant/Screenshots/demo_2.png)
 
 ## How to Run Locally
 1. Install dependencies:
